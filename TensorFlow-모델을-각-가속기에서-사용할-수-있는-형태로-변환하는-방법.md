@@ -2,6 +2,7 @@
 tensorflow 모델 만들기
 
 - mnist 모델을 만드는 기본 예제를  사용하였다.
+(https://github.com/tensorflow/models/tree/master/official)
 
 - 기본 모델과 양자화 모델 2가지를 만드는데, 변환 방법에 따라 여러가지 가속기를 사용할 수 있다.
 
