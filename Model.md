@@ -1,5 +1,4 @@
-![](file:///C:/Users/Junha/Downloads/model.png)
-
+![](https://github.com/pinguin-der-bellt/ssl-2020/blob/main/model.png?raw=true)
 tensorflow 모델 만들기
 
 - mnist 모델을 만드는 기본 예제를  사용하였다.
