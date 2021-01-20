@@ -35,3 +35,5 @@ tensorflow 모델 만들기
 
 [출처] https://software.intel.com/content/www/ru/ru/develop/articles/openvino-relnotes-2020.html
 https://docs.openvinotoolkit.org/latest/pot_README.html
+- Post-Training Optimization은 train 데이터가 필요 없고, full precision model을 low precision model로 바꿔준다.
+ ( ?? 
