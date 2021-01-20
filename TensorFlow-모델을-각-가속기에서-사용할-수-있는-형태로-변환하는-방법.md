@@ -32,4 +32,5 @@ tensorflow 모델 만들기
 ![](https://github.com/pinguin-der-bellt/ssl-2020/blob/main/mnist/tensorflow/model/quant_result%20(1).PNG?raw=true)
 ![](https://github.com/pinguin-der-bellt/ssl-2020/blob/main/mnist/tensorflow/model/quant_X_result%20(1).PNG?raw=true)
 ![](https://software.intel.com/content/dam/develop/external/us/en/images/post-training-optimization-tool-777783.png)
+
 [출처] https://software.intel.com/content/www/ru/ru/develop/articles/openvino-relnotes-2020.html
