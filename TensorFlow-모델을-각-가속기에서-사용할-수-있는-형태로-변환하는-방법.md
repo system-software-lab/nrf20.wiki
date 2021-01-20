@@ -45,6 +45,7 @@ https://github.com/avbelova/POT_tutorial/blob/master/basic_materials/SampLeNet_F
 https://docs.openvinotoolkit.org/latest/omz_tools_accuracy_checker_accuracy_checker_launcher_dlsdk_launcher_readme.html
 "device - specifies which device will be used for infer. Supported: CPU, GPU, FPGA, MYRIAD, HDDL, Heterogeneous plugin as HETERO:target_device,fallback_device and Multi device plugin as"
 POT에 .json file로 hardware configs를 넣어준다. -> hardware configs: MYRIAD(VPU)
+https://docs.openvinotoolkit.org/latest/openvino_docs_IE_DG_supported_plugins_MYRIAD.html
 
 예시:
 launchers:
