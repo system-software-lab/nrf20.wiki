@@ -31,3 +31,4 @@ tensorflow 모델 만들기
 - 모델 크기는 양자화 모델이 6.66MB, 기본 모델이 6.38MB이다.
 ![](https://github.com/pinguin-der-bellt/ssl-2020/blob/main/mnist/tensorflow/model/quant_result%20(1).PNG?raw=true)
 ![](https://github.com/pinguin-der-bellt/ssl-2020/blob/main/mnist/tensorflow/model/quant_X_result%20(1).PNG?raw=true)
+![](https://software.intel.com/content/dam/develop/external/us/en/images/post-training-optimization-tool-777783.png)
