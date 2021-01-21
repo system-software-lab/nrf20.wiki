@@ -7,6 +7,9 @@ tensorflow 모델 만들기
 - 기본 모델과 양자화 모델 2가지를 만드는데, 변환 방법에 따라 여러가지 가속기를 사용할 수 있다.
 
 - summary 함수를 사용하면 layer 정보를 얻을 수 있다.
+[model_summary1](https://github.com/pinguin-der-bellt/ssl-2020/blob/main/mnist/tensorflow/model/quant_result%20(1).PNG?raw=true) ,
+[model_summary2](https://github.com/pinguin-der-bellt/ssl-2020/blob/main/mnist/tensorflow/model/quant_X_result%20(1).PNG?raw=true)
+
 
 - 양자화 모델을 만들 때에는 기존의 train 데이터를 이용하면 된다. 
   (기본 모델을 만들 때와 다른 손실 함수를 사용하는 경우가 있는데, 같은  함수를 사용하였다.)
@@ -30,5 +33,3 @@ tensorflow 모델 만들기
 
 - 모델 크기는 양자화 모델이 6.66MB, 기본 모델이 6.38MB이다.
 
-[model_summary1](https://github.com/pinguin-der-bellt/ssl-2020/blob/main/mnist/tensorflow/model/quant_result%20(1).PNG?raw=true)
-[model_summary2](https://github.com/pinguin-der-bellt/ssl-2020/blob/main/mnist/tensorflow/model/quant_X_result%20(1).PNG?raw=true)
