@@ -60,3 +60,14 @@ Python .\mo_tf.py --saved_model_dir C:\Users\user\Document\saved_model_quant --i
 ## TPU에서 사용할 모델 만들기
 
 - tflite converter에서 option DEFAULT를 반드시 줘야 한다.
+
+``converter.optimizations = [tf.lite.Optimize.DEFAULT]
+``
+
+![](https://github.com/system-software-lab/nrf20/blob/main/convert/edge_tpu_model.PNG?raw=true)
+- Linux에서 edgetpu compiler를 설치하여 .tflite 파일을 compile 하면 _edgetpu가 붙은 모델이 나온다. 
+
+- .log 파일에 지원이 안 되는 layer가 나온다.
+
+- https://www.tensorflow.org/lite/guide/ops_compatibility
+- https://www.tensorflow.org/lite/guide/faq#why_are_some_operations_not_implemented_in_tensorflow_lite
