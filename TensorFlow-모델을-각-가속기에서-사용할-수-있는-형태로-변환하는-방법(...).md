@@ -56,3 +56,7 @@ Python .\mo_tf.py --saved_model_dir C:\Users\user\Document\saved_model_quant --i
 ``
 
 ![](https://github.com/system-software-lab/nrf20/blob/main/convert/openvino_model_convert.PNG?raw=true)
+
+## TPU에서 사용할 모델 만들기
+
+- tflite converter에서 option DEFAULT를 반드시 줘야 한다.
