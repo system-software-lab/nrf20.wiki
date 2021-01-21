@@ -1,5 +1,5 @@
 ![](https://github.com/pinguin-der-bellt/ssl-2020/blob/main/model.png?raw=true)
-tensorflow 모델 만들기
+## tensorflow 모델 만들기
 
 - mnist 모델을 만드는 기본 예제를  사용하였다.
 (https://github.com/tensorflow/models/tree/master/official)
@@ -33,3 +33,24 @@ tensorflow 모델 만들기
 
 - 모델 크기는 양자화 모델이 6.66MB, 기본 모델이 6.38MB이다.
 
+## CPU에서 사용할 모델 만들기
+
+- tflite converter에 기본 모델이나 양자화 모델을 넣으면 끝이다. converter에 아무 옵션을 주지 않아도 변환이 가능하다.
+
+- raspberry pi에서 사용할 모델을 C array로 바꾸지 않아도 된다. raspberry pi말고 다른 microcontroller에서 쓸 때는 C array를 쓰는 지 모르겠다.
+
+- 양자화 모델로 만든 모델 크기는 1.57MB, 기본 모델로 만든 모델 크기는 6.27MB이다.
+
+## VPU에서 사용할 모델 만들기
+
+- model optimizer를 사용해야하는데 라즈베리파이에서 사용할 수는 없고, openvino toolkit을 PC에 설치해 사용했다.
+
+![](https://github.com/pinguin-der-bellt/ssl-2020/blob/main/pre.PNG?raw=true)
+
+- tensorflow version 1, version 2 등 변환할 프레임 워크에 따라 필요한 것을 설치하고 mo_tf를 이용할 수 있다.
+
+- tensorflow 에서 Non 값으로 -1을 사용한 것을 그대로 input dim에 넣으면 안 되고 대신 1을 넣어줘야 한다.
+
+``
+Python .\mo_tf.py --saved_model_dir C:\Users\user\Document\saved_model_quant --input_shape [1,28,28,1]
+``
