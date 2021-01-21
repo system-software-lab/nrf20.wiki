@@ -54,3 +54,5 @@
 ``
 Python .\mo_tf.py --saved_model_dir C:\Users\user\Document\saved_model_quant --input_shape [1,28,28,1]
 ``
+
+![](https://github.com/system-software-lab/nrf20/blob/main/convert/openvino_model_convert.PNG?raw=true)
